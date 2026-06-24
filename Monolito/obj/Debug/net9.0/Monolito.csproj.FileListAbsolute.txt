@@ -1,0 +1,15 @@
+E:\Examen Arquitectura\Monolito\bin\Debug\net9.0\Monolito.exe
+E:\Examen Arquitectura\Monolito\bin\Debug\net9.0\Monolito.deps.json
+E:\Examen Arquitectura\Monolito\bin\Debug\net9.0\Monolito.runtimeconfig.json
+E:\Examen Arquitectura\Monolito\bin\Debug\net9.0\Monolito.dll
+E:\Examen Arquitectura\Monolito\bin\Debug\net9.0\Monolito.pdb
+E:\Examen Arquitectura\Monolito\obj\Debug\net9.0\Monolito.GeneratedMSBuildEditorConfig.editorconfig
+E:\Examen Arquitectura\Monolito\obj\Debug\net9.0\Monolito.AssemblyInfoInputs.cache
+E:\Examen Arquitectura\Monolito\obj\Debug\net9.0\Monolito.AssemblyInfo.cs
+E:\Examen Arquitectura\Monolito\obj\Debug\net9.0\Monolito.csproj.CoreCompileInputs.cache
+E:\Examen Arquitectura\Monolito\obj\Debug\net9.0\Monolito.dll
+E:\Examen Arquitectura\Monolito\obj\Debug\net9.0\refint\Monolito.dll
+E:\Examen Arquitectura\Monolito\obj\Debug\net9.0\Monolito.pdb
+E:\Examen Arquitectura\Monolito\obj\Debug\net9.0\Monolito.genruntimeconfig.cache
+E:\Examen Arquitectura\Monolito\obj\Debug\net9.0\ref\Monolito.dll
+E:\Examen Arquitectura\Monolito\obj\Debug\net9.0\Monolito.sourcelink.json

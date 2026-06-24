@@ -1,0 +1,12 @@
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\bin\Debug\net9.0\CapaDatos.deps.json
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\bin\Debug\net9.0\CapaDatos.dll
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\bin\Debug\net9.0\CapaDatos.pdb
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\obj\Debug\net9.0\CapaDatos.GeneratedMSBuildEditorConfig.editorconfig
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\obj\Debug\net9.0\CapaDatos.AssemblyInfoInputs.cache
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\obj\Debug\net9.0\CapaDatos.AssemblyInfo.cs
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\obj\Debug\net9.0\CapaDatos.csproj.CoreCompileInputs.cache
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\obj\Debug\net9.0\CapaDatos.sourcelink.json
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\obj\Debug\net9.0\CapaDatos.dll
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\obj\Debug\net9.0\refint\CapaDatos.dll
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\obj\Debug\net9.0\CapaDatos.pdb
+E:\Examen Arquitectura\Monolito\TresCapas\CapaDatos\obj\Debug\net9.0\ref\CapaDatos.dll

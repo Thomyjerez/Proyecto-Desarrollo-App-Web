@@ -1,0 +1,16 @@
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\CapaNegocio.csproj.AssemblyReference.cache
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\CapaNegocio.GeneratedMSBuildEditorConfig.editorconfig
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\CapaNegocio.AssemblyInfoInputs.cache
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\CapaNegocio.AssemblyInfo.cs
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\CapaNegocio.csproj.CoreCompileInputs.cache
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\CapaNegocio.sourcelink.json
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\bin\Debug\net9.0\CapaNegocio.deps.json
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\bin\Debug\net9.0\CapaNegocio.dll
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\bin\Debug\net9.0\CapaNegocio.pdb
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\bin\Debug\net9.0\CapaDatos.dll
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\bin\Debug\net9.0\CapaDatos.pdb
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\CapaNego.81B9D119.Up2Date
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\CapaNegocio.dll
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\refint\CapaNegocio.dll
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\CapaNegocio.pdb
+E:\Examen Arquitectura\Monolito\TresCapas\CapaNegocio\obj\Debug\net9.0\ref\CapaNegocio.dll
